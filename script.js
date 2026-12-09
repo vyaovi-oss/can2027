@@ -51,18 +51,20 @@
   }
 
   /* ---------- 3. Bannières 1xBet : <div data-banner="728x90" data-pos="haut"> ---------- */
+  // Images officielles 1xBet (fichiers à la racine du site)
+  var IMAGES = {
+    '728x90':  { src: '1xbet-750x100.gif', w: 750, h: 100 },
+    '300x250': { src: '1xbet-300x250.gif', w: 300, h: 250 },
+    '300x50':  { src: '1xbet-300x50.gif',  w: 300, h: 50 }
+  };
   function banniere(format, pos) {
-    var cls = format === '728x90' ? 'ban-728' : format === '300x250' ? 'ban-300' : 'ban-50';
+    var img = IMAGES[format] || IMAGES['300x250'];
     var a = document.createElement('a');
+    a.className = 'ban-img';
     a.setAttribute('data-bk', '1xbet');
     a.setAttribute('data-pos', 'banniere-' + format + '-' + pos);
-    a.setAttribute('aria-label', 'Bonus 1xBet avec le code ' + CONFIG.code);
-    a.innerHTML =
-      '<span class="ban ' + cls + '">' +
-        '<span class="bk">1X<i>BET</i></span>' +
-        '<span class="off">Bonus <em>130 000 FCFA</em><br>Code : <em>' + CONFIG.code + '</em></span>' +
-        '<span class="cta">Je m\'inscris</span>' +
-      '</span>';
+    a.innerHTML = '<img src="' + img.src + '" width="' + img.w + '" height="' + img.h +
+      '" alt="Bonus 1xBet avec le code ' + CONFIG.code + '" loading="lazy">';
     preparerLien(a);
     return a;
   }
