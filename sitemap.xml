@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://can2027.info/</loc><lastmod>2026-12-09</lastmod><priority>1.0</priority></url>
-  <url><loc>https://can2027.info/equipes-qualifiees.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://can2027.info/calendrier.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://can2027.info/stades.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://can2027.info/ou-regarder.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://can2027.info/pronostics.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://can2027.info/equipes-qualifiees</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://can2027.info/calendrier</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://can2027.info/stades</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://can2027.info/ou-regarder</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://can2027.info/pronostics</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
 </urlset>
