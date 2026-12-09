@@ -11,7 +11,7 @@
     code: 'FAPRONO',
     whatsapp: 'https://whatsapp.com/channel/0029Vb8ndj9GufIrQJ6QW42e',
     bookmakers: {
-      '1xbet':  { nom: '1xBet',  url: 'https://reffpa.com/L?tag=d_6453418m_97c_&site=6453418&ad=97', bonus: "jusqu'à 130 000 FCFA" },
+      '1xbet':  { nom: '1xBet',  url: 'https://reffpa.com/L?tag=d_6474886m_97c_&site=6474886&ad=97', bonus: "jusqu'à 130 000 FCFA" },
       'melbet': { nom: 'Melbet', url: 'https://refpa3665.com/L?tag=d_6453433m_59775c_&site=6453433&ad=59775', bonus: "jusqu'à 130 000 FCFA" },
       '1win':   { nom: '1Win',   url: 'https://lkdd.cc/543b26', bonus: "jusqu'à 100 $" }
     },
